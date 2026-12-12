@@ -18,19 +18,19 @@
         ]
       },
       "properties": {
-        "latitude": 14.89372,
-        "longitude": 74.22493,
-        "bright_ti4": 334.3,
-        "scan": 0.47,
-        "track": 0.64,
-        "acq_date": "2026-12-11",
+        "latitude": 14.66642,
+        "longitude": 74.31387,
+        "bright_ti4": 333.25,
+        "scan": 0.45,
+        "track": 0.47,
+        "acq_date": "2026-12-12",
         "acq_time": "12:00:00 AM",
         "satellite": "N21",
         "instrument": "VIIRS",
         "confidence": "n",
         "version": "2.0NRT",
-        "bright_ti5": 303.21,
-        "frp": 7.29,
+        "bright_ti5": 308.22,
+        "frp": 3.35,
         "daynight": "D"
       }
     }
