@@ -1,41 +1,41 @@
-[2026-12-29T00:52:51.828Z] Debug logging initialized
-[2026-12-29T00:53:03.659Z] Finished generating Dam Levels
-[2026-12-29T00:53:15.182Z] Finished generating HAM Radio Operators
-[2026-12-29T00:53:26.967Z] Finished generating MHA Units
-[2026-12-29T00:53:32.762Z] Finished generating Heavy Machinery
-[2026-12-29T00:53:44.225Z] Finished generating Civil Supplies Godowns
-[2026-12-29T00:53:44.616Z] Finished generating Apada Mitras
-[2026-12-29T00:53:45.168Z] Finished generating Panchayats
-[2026-12-29T00:53:46.038Z] Finished generating Hospitals
-[2026-12-29T00:53:57.901Z] Finished generating NASA FIRMS
-[2026-12-29T00:54:08.311Z] Finished generating Fire Stations
-[2026-12-29T00:54:08.641Z] Finished generating Police Stations
-[2026-12-29T00:54:19.145Z] Finished generating Water Resources
-[2026-12-29T00:54:29.537Z] Finished generating Capacity Building
-[2026-12-29T00:54:39.972Z] Finished generating Cyclone Shelters
-[2026-12-29T00:54:40.376Z] Finished generating River Gauges
-[2026-12-29T00:54:40.751Z] Finished generating Mutual Aid Agencies
-[2026-12-29T00:54:41.216Z] Finished generating Schools
-[2026-12-29T00:54:41.571Z] Finished generating Tree Cutters
-[2026-12-29T00:54:52.040Z] Finished generating Ambulances
-[2026-12-29T00:54:52.040Z] File Caching finished
-[2026-12-29T00:54:52.041Z] Finished checking Dam Levels
-[2026-12-29T00:54:52.041Z] Finished checking HAM Radio Operators
-[2026-12-29T00:54:52.041Z] Finished checking MHA Units
-[2026-12-29T00:54:52.041Z] Finished checking Heavy Machinery
-[2026-12-29T00:54:52.042Z] Finished checking Civil Supplies Godowns
-[2026-12-29T00:54:52.042Z] Finished checking Apada Mitras
-[2026-12-29T00:54:52.042Z] Finished checking Panchayats
-[2026-12-29T00:54:52.042Z] Finished checking Hospitals
-[2026-12-29T00:54:52.042Z] Finished checking NASA FIRMS
-[2026-12-29T00:54:52.042Z] Finished checking Fire Stations
-[2026-12-29T00:54:52.042Z] Finished checking Police Stations
-[2026-12-29T00:54:52.042Z] Finished checking Water Resources
-[2026-12-29T00:54:52.042Z] Finished checking Capacity Building
-[2026-12-29T00:54:52.042Z] Finished checking Cyclone Shelters
-[2026-12-29T00:54:52.042Z] Finished checking River Gauges
-[2026-12-29T00:54:52.042Z] Finished checking Mutual Aid Agencies
-[2026-12-29T00:54:52.043Z] Finished checking Schools
-[2026-12-29T00:54:52.044Z] Finished checking Tree Cutters
-[2026-12-29T00:54:52.044Z] Finished checking Ambulances
-[2026-12-29T00:54:52.044Z] File Checking finished
+[2026-12-29T07:58:44.417Z] Debug logging initialized
+[2026-12-29T07:58:56.113Z] Finished generating Dam Levels
+[2026-12-29T07:59:06.442Z] Finished generating HAM Radio Operators
+[2026-12-29T07:59:16.763Z] Finished generating MHA Units
+[2026-12-29T07:59:28.498Z] Finished generating Heavy Machinery
+[2026-12-29T07:59:35.812Z] Finished generating Civil Supplies Godowns
+[2026-12-29T07:59:36.192Z] Finished generating Apada Mitras
+[2026-12-29T07:59:36.710Z] Finished generating Panchayats
+[2026-12-29T07:59:41.512Z] Finished generating Hospitals
+[2026-12-29T07:59:53.983Z] Finished generating NASA FIRMS
+[2026-12-29T07:59:54.428Z] Finished generating Fire Stations
+[2026-12-29T08:00:05.023Z] Finished generating Police Stations
+[2026-12-29T08:00:05.481Z] Finished generating Water Resources
+[2026-12-29T08:00:05.921Z] Finished generating Capacity Building
+[2026-12-29T08:00:06.249Z] Finished generating Cyclone Shelters
+[2026-12-29T08:00:17.705Z] Finished generating River Gauges
+[2026-12-29T08:00:18.299Z] Finished generating Mutual Aid Agencies
+[2026-12-29T08:00:30.584Z] Finished generating Schools
+[2026-12-29T08:00:40.954Z] Finished generating Tree Cutters
+[2026-12-29T08:00:41.341Z] Finished generating Ambulances
+[2026-12-29T08:00:41.341Z] File Caching finished
+[2026-12-29T08:00:41.341Z] Finished checking Dam Levels
+[2026-12-29T08:00:41.341Z] Finished checking HAM Radio Operators
+[2026-12-29T08:00:41.341Z] Finished checking MHA Units
+[2026-12-29T08:00:41.342Z] Finished checking Heavy Machinery
+[2026-12-29T08:00:41.342Z] Finished checking Civil Supplies Godowns
+[2026-12-29T08:00:41.342Z] Finished checking Apada Mitras
+[2026-12-29T08:00:41.342Z] Finished checking Panchayats
+[2026-12-29T08:00:41.342Z] Finished checking Hospitals
+[2026-12-29T08:00:41.342Z] Finished checking NASA FIRMS
+[2026-12-29T08:00:41.342Z] Finished checking Fire Stations
+[2026-12-29T08:00:41.342Z] Loading... found in /home/runner/work/google-sheets-to-json-converter/google-sheets-to-json-converter/main-branch/data/Police-Stations.csv
+[2026-12-29T08:00:41.342Z] Finished checking Water Resources
+[2026-12-29T08:00:41.342Z] Finished checking Capacity Building
+[2026-12-29T08:00:41.343Z] Finished checking Cyclone Shelters
+[2026-12-29T08:00:41.343Z] Finished checking River Gauges
+[2026-12-29T08:00:41.343Z] Finished checking Mutual Aid Agencies
+[2026-12-29T08:00:41.344Z] Finished checking Schools
+[2026-12-29T08:00:41.344Z] Finished checking Tree Cutters
+[2026-12-29T08:00:41.344Z] Finished checking Ambulances
+[2026-12-29T08:00:41.344Z] File Checking finished
